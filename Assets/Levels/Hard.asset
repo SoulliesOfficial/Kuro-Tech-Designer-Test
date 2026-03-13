@@ -1,0 +1,880 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 605f557e607edd941a4f7df93e32c2a8, type: 3}
+  m_Name: Hard
+  m_EditorClassIdentifier: 
+  width: 11
+  height: 11
+  cells:
+  - rid: 187281204676919961
+  - rid: 187281204676919962
+  - rid: 187281204676919963
+  - rid: 187281204676919964
+  - rid: 187281204676919965
+  - rid: 187281204676919966
+  - rid: 187281204676919967
+  - rid: 187281204676919968
+  - rid: 187281204676919969
+  - rid: 187281204676919970
+  - rid: 187281204676919971
+  - rid: 187281204676919972
+  - rid: 187281204676919973
+  - rid: 187281204676919974
+  - rid: 187281204676920084
+  - rid: 187281204676920083
+  - rid: 187281204676919977
+  - rid: 187281204676919978
+  - rid: 187281204676919979
+  - rid: 187281204676919980
+  - rid: 187281204676920085
+  - rid: 187281204676919982
+  - rid: 187281204676919983
+  - rid: 187281204676919984
+  - rid: 187281204676919985
+  - rid: 187281204676919986
+  - rid: 187281204676919987
+  - rid: 187281204676919988
+  - rid: 187281204676919989
+  - rid: 187281204676919990
+  - rid: 187281204676919991
+  - rid: 187281204676919992
+  - rid: 187281204676919993
+  - rid: 187281204676919994
+  - rid: 187281215494029421
+  - rid: 187281204676919996
+  - rid: 187281204676919997
+  - rid: 187281204676919998
+  - rid: 187281204676919999
+  - rid: 187281204676920000
+  - rid: 187281204676920001
+  - rid: 187281204676920086
+  - rid: 187281204676920097
+  - rid: 187281204676920004
+  - rid: 187281204676920005
+  - rid: 187281204676920006
+  - rid: 187281204676920007
+  - rid: 187281204676920008
+  - rid: 187281204676920009
+  - rid: 187281204676920010
+  - rid: 187281204676920011
+  - rid: 187281204676920012
+  - rid: 187281204676920013
+  - rid: 187281204676920014
+  - rid: 187281204676920015
+  - rid: 187281204676920016
+  - rid: 187281204676920111
+  - rid: 187281204676920112
+  - rid: 187281204676920113
+  - rid: 187281204676920020
+  - rid: 187281204676920021
+  - rid: 187281204676920022
+  - rid: 187281204676920089
+  - rid: 187281204676920024
+  - rid: 187281204676920088
+  - rid: 187281204676920026
+  - rid: 187281204676920027
+  - rid: 187281204676920100
+  - rid: 187281204676920029
+  - rid: 187281204676920030
+  - rid: 187281204676920031
+  - rid: 187281204676920098
+  - rid: 187281204676920114
+  - rid: 187281204676920034
+  - rid: 187281204676920035
+  - rid: 187281204676920036
+  - rid: 187281204676920037
+  - rid: 187281204676920038
+  - rid: 187281204676920039
+  - rid: 187281204676920040
+  - rid: 187281204676920107
+  - rid: 187281204676920042
+  - rid: 187281204676920043
+  - rid: 187281204676920102
+  - rid: 187281204676920045
+  - rid: 187281204676920046
+  - rid: 187281204676920047
+  - rid: 187281204676920048
+  - rid: 187281204676920049
+  - rid: 187281204676920109
+  - rid: 187281204676920110
+  - rid: 187281204676920099
+  - rid: 187281204676920053
+  - rid: 187281204676920054
+  - rid: 187281204676920055
+  - rid: 187281204676920056
+  - rid: 187281204676920105
+  - rid: 187281204676920106
+  - rid: 187281204676920059
+  - rid: 187281204676920060
+  - rid: 187281204676920108
+  - rid: 187281204676920062
+  - rid: 187281204676920063
+  - rid: 187281204676920064
+  - rid: 187281204676920065
+  - rid: 187281204676920094
+  - rid: 187281204676920067
+  - rid: 187281204676920068
+  - rid: 187281204676920104
+  - rid: 187281204676920070
+  - rid: 187281204676920071
+  - rid: 187281204676920072
+  - rid: 187281204676920073
+  - rid: 187281204676920074
+  - rid: 187281204676920075
+  - rid: 187281204676920076
+  - rid: 187281204676920077
+  - rid: 187281204676920078
+  - rid: 187281204676920079
+  - rid: 187281204676920080
+  - rid: 187281204676920081
+  references:
+    version: 2
+    RefIds:
+    - rid: 187281204676919961
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 0
+        cellType: 1
+    - rid: 187281204676919962
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 0
+        cellType: 1
+    - rid: 187281204676919963
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 0
+        cellType: 1
+    - rid: 187281204676919964
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 0
+        cellType: 1
+    - rid: 187281204676919965
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 0
+        cellType: 1
+    - rid: 187281204676919966
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 0
+        cellType: 1
+    - rid: 187281204676919967
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 0
+        cellType: 1
+    - rid: 187281204676919968
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 0
+        cellType: 1
+    - rid: 187281204676919969
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 0
+        cellType: 1
+    - rid: 187281204676919970
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 0
+        cellType: 1
+    - rid: 187281204676919971
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 0
+        cellType: 1
+    - rid: 187281204676919972
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 1
+        cellType: 1
+    - rid: 187281204676919973
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 1
+        cellType: 0
+    - rid: 187281204676919974
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 1
+        cellType: 3
+    - rid: 187281204676919977
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 1
+        cellType: 0
+    - rid: 187281204676919978
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 1
+        cellType: 0
+    - rid: 187281204676919979
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 1
+        cellType: 0
+    - rid: 187281204676919980
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 1
+        cellType: 0
+    - rid: 187281204676919982
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 1
+        cellType: 1
+    - rid: 187281204676919983
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 2
+        cellType: 1
+    - rid: 187281204676919984
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 2
+        cellType: 0
+    - rid: 187281204676919985
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 2
+        cellType: 0
+    - rid: 187281204676919986
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 2
+        cellType: 1
+    - rid: 187281204676919987
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 2
+        cellType: 1
+    - rid: 187281204676919988
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 2
+        cellType: 1
+    - rid: 187281204676919989
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 2
+        cellType: 1
+    - rid: 187281204676919990
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 2
+        cellType: 1
+    - rid: 187281204676919991
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 2
+        cellType: 1
+    - rid: 187281204676919992
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 2
+        cellType: 0
+    - rid: 187281204676919993
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 2
+        cellType: 1
+    - rid: 187281204676919994
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 3
+        cellType: 1
+    - rid: 187281204676919996
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 3
+        cellType: 0
+    - rid: 187281204676919997
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 3
+        cellType: 2
+    - rid: 187281204676919998
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 3
+        cellType: 2
+    - rid: 187281204676919999
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 3
+        cellType: 2
+    - rid: 187281204676920000
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 3
+        cellType: 2
+    - rid: 187281204676920001
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 3
+        cellType: 2
+    - rid: 187281204676920004
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 3
+        cellType: 1
+    - rid: 187281204676920005
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 4
+        cellType: 1
+    - rid: 187281204676920006
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 4
+        cellType: 0
+    - rid: 187281204676920007
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 4
+        cellType: 0
+    - rid: 187281204676920008
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 4
+        cellType: 1
+    - rid: 187281204676920009
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 4
+        cellType: 1
+    - rid: 187281204676920010
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 4
+        cellType: 1
+    - rid: 187281204676920011
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 4
+        cellType: 0
+    - rid: 187281204676920012
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 4
+        cellType: 0
+    - rid: 187281204676920013
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 4
+        cellType: 1
+    - rid: 187281204676920014
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 4
+        cellType: 1
+    - rid: 187281204676920015
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 4
+        cellType: 1
+    - rid: 187281204676920016
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 5
+        cellType: 1
+    - rid: 187281204676920020
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 5
+        cellType: 0
+    - rid: 187281204676920021
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 5
+        cellType: 0
+    - rid: 187281204676920022
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 5
+        cellType: 0
+    - rid: 187281204676920024
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 5
+        cellType: 1
+    - rid: 187281204676920026
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 5
+        cellType: 1
+    - rid: 187281204676920027
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 6
+        cellType: 1
+    - rid: 187281204676920029
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 6
+        cellType: 0
+    - rid: 187281204676920030
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 6
+        cellType: 1
+    - rid: 187281204676920031
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 6
+        cellType: 0
+    - rid: 187281204676920034
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 6
+        cellType: 0
+    - rid: 187281204676920035
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 6
+        cellType: 0
+    - rid: 187281204676920036
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 6
+        cellType: 0
+    - rid: 187281204676920037
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 6
+        cellType: 1
+    - rid: 187281204676920038
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 7
+        cellType: 1
+    - rid: 187281204676920039
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 7
+        cellType: 0
+    - rid: 187281204676920040
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 7
+        cellType: 0
+    - rid: 187281204676920042
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 7
+        cellType: 1
+    - rid: 187281204676920043
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 7
+        cellType: 1
+    - rid: 187281204676920045
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 7
+        cellType: 1
+    - rid: 187281204676920046
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 7
+        cellType: 1
+    - rid: 187281204676920047
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 7
+        cellType: 0
+    - rid: 187281204676920048
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 7
+        cellType: 1
+    - rid: 187281204676920049
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 8
+        cellType: 1
+    - rid: 187281204676920053
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 8
+        cellType: 0
+    - rid: 187281204676920054
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 8
+        cellType: 2
+    - rid: 187281204676920055
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 8
+        cellType: 2
+    - rid: 187281204676920056
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 8
+        cellType: 2
+    - rid: 187281204676920059
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 8
+        cellType: 1
+    - rid: 187281204676920060
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 9
+        cellType: 1
+    - rid: 187281204676920062
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 9
+        cellType: 0
+    - rid: 187281204676920063
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 9
+        cellType: 0
+    - rid: 187281204676920064
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 9
+        cellType: 1
+    - rid: 187281204676920065
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 9
+        cellType: 1
+    - rid: 187281204676920067
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 9
+        cellType: 0
+    - rid: 187281204676920068
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 9
+        cellType: 0
+    - rid: 187281204676920070
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 9
+        cellType: 1
+    - rid: 187281204676920071
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 0
+        y: 10
+        cellType: 1
+    - rid: 187281204676920072
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 10
+        cellType: 1
+    - rid: 187281204676920073
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 10
+        cellType: 1
+    - rid: 187281204676920074
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 10
+        cellType: 1
+    - rid: 187281204676920075
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 10
+        cellType: 1
+    - rid: 187281204676920076
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 10
+        cellType: 1
+    - rid: 187281204676920077
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 10
+        cellType: 1
+    - rid: 187281204676920078
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 10
+        cellType: 1
+    - rid: 187281204676920079
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 10
+        cellType: 1
+    - rid: 187281204676920080
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 10
+        cellType: 1
+    - rid: 187281204676920081
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 10
+        y: 10
+        cellType: 1
+    - rid: 187281204676920083
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 4
+        y: 1
+        cellType: 4
+        color: 0
+    - rid: 187281204676920084
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 1
+        cellType: 0
+    - rid: 187281204676920085
+      type: {class: TeleportCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 1
+        cellType: 7
+        teleportId: 1
+    - rid: 187281204676920086
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 3
+        cellType: 4
+        color: 0
+    - rid: 187281204676920088
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 5
+        cellType: 6
+        color: 3
+    - rid: 187281204676920089
+      type: {class: TeleportCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 7
+        y: 5
+        cellType: 7
+        teleportId: 1
+    - rid: 187281204676920094
+      type: {class: TeleportCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 9
+        cellType: 7
+        teleportId: 2
+    - rid: 187281204676920097
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 3
+        cellType: 0
+    - rid: 187281204676920098
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 5
+        y: 6
+        cellType: 5
+        color: 3
+    - rid: 187281204676920099
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 8
+        cellType: 0
+    - rid: 187281204676920100
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 6
+        cellType: 1
+    - rid: 187281204676920102
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 7
+        cellType: 4
+        color: 0
+    - rid: 187281204676920104
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 9
+        cellType: 0
+    - rid: 187281204676920105
+      type: {class: TeleportCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 8
+        y: 8
+        cellType: 7
+        teleportId: 2
+    - rid: 187281204676920106
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 9
+        y: 8
+        cellType: 0
+    - rid: 187281204676920107
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 7
+        cellType: 6
+        color: 2
+    - rid: 187281204676920108
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 9
+        cellType: 0
+    - rid: 187281204676920109
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 8
+        cellType: 0
+    - rid: 187281204676920110
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 8
+        cellType: 5
+        color: 2
+    - rid: 187281204676920111
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 5
+        cellType: 0
+    - rid: 187281204676920112
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 2
+        y: 5
+        cellType: 5
+        color: 1
+    - rid: 187281204676920113
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 3
+        y: 5
+        cellType: 0
+    - rid: 187281204676920114
+      type: {class: ColoredCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 6
+        y: 6
+        cellType: 6
+        color: 1
+    - rid: 187281215494029421
+      type: {class: LevelCell, ns: , asm: Assembly-CSharp}
+      data:
+        x: 1
+        y: 3
+        cellType: 0
